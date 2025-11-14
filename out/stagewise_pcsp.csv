@@ -1,0 +1,4 @@
+proto,stage,width,batch,rounds,bytes,latency_ms
+PCSP,linear,16,10,2,3072.0,0.224576
+PCSP,linear+relu,16,10,4,3232.0,0.425856
+PCSP,linear+relu+sigmoid,16,10,13,3402.0,1.327216

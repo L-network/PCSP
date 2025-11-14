@@ -1,0 +1,73 @@
+batch,error,proto,stage,width
+64,"Baseline command failed: G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\venv\Scripts\python.exe G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\protocols\ABY3\run_inference.py --stage linear+relu+sigmoid --width 16 --batch 64
+Output:
+usage: Auto-bench & simulate inference cost [-h] [-i ITERS] [--csv FILE]
+                                            layer [layer ...]
+Auto-bench & simulate inference cost: error: argument layer: invalid int value: 'linear+relu+sigmoid'
+",ABY3,linear+relu+sigmoid,16
+128,"Baseline command failed: G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\venv\Scripts\python.exe G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\protocols\ABY3\run_inference.py --stage linear+relu+sigmoid --width 16 --batch 128
+Output:
+usage: Auto-bench & simulate inference cost [-h] [-i ITERS] [--csv FILE]
+                                            layer [layer ...]
+Auto-bench & simulate inference cost: error: argument layer: invalid int value: 'linear+relu+sigmoid'
+",ABY3,linear+relu+sigmoid,16
+64,"Baseline command failed: G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\venv\Scripts\python.exe G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\protocols\ABY3\run_inference.py --stage linear+relu+sigmoid --width 32 --batch 64
+Output:
+usage: Auto-bench & simulate inference cost [-h] [-i ITERS] [--csv FILE]
+                                            layer [layer ...]
+Auto-bench & simulate inference cost: error: argument layer: invalid int value: 'linear+relu+sigmoid'
+",ABY3,linear+relu+sigmoid,32
+128,"Baseline command failed: G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\venv\Scripts\python.exe G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\protocols\ABY3\run_inference.py --stage linear+relu+sigmoid --width 32 --batch 128
+Output:
+usage: Auto-bench & simulate inference cost [-h] [-i ITERS] [--csv FILE]
+                                            layer [layer ...]
+Auto-bench & simulate inference cost: error: argument layer: invalid int value: 'linear+relu+sigmoid'
+",ABY3,linear+relu+sigmoid,32
+64,"Baseline command failed: G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\venv\Scripts\python.exe G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\protocols\SecureNN\run_inference.py --stage linear+relu+sigmoid --width 16 --batch 64
+Output:
+usage: Auto-bench & simulate inference cost [-h] [-i ITERS] [--csv FILE]
+                                            layer [layer ...]
+Auto-bench & simulate inference cost: error: argument layer: invalid int value: 'linear+relu+sigmoid'
+",SecureNN,linear+relu+sigmoid,16
+128,"Baseline command failed: G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\venv\Scripts\python.exe G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\protocols\SecureNN\run_inference.py --stage linear+relu+sigmoid --width 16 --batch 128
+Output:
+usage: Auto-bench & simulate inference cost [-h] [-i ITERS] [--csv FILE]
+                                            layer [layer ...]
+Auto-bench & simulate inference cost: error: argument layer: invalid int value: 'linear+relu+sigmoid'
+",SecureNN,linear+relu+sigmoid,16
+64,"Baseline command failed: G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\venv\Scripts\python.exe G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\protocols\SecureNN\run_inference.py --stage linear+relu+sigmoid --width 32 --batch 64
+Output:
+usage: Auto-bench & simulate inference cost [-h] [-i ITERS] [--csv FILE]
+                                            layer [layer ...]
+Auto-bench & simulate inference cost: error: argument layer: invalid int value: 'linear+relu+sigmoid'
+",SecureNN,linear+relu+sigmoid,32
+128,"Baseline command failed: G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\venv\Scripts\python.exe G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\protocols\SecureNN\run_inference.py --stage linear+relu+sigmoid --width 32 --batch 128
+Output:
+usage: Auto-bench & simulate inference cost [-h] [-i ITERS] [--csv FILE]
+                                            layer [layer ...]
+Auto-bench & simulate inference cost: error: argument layer: invalid int value: 'linear+relu+sigmoid'
+",SecureNN,linear+relu+sigmoid,32
+64,"Baseline command failed: G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\venv\Scripts\python.exe G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\protocols\MPSPDZ\run_inference.py --stage linear+relu+sigmoid --width 16 --batch 64
+Output:
+usage: Auto-bench & simulate inference cost [-h] [-i ITERS] [--csv FILE]
+                                            layer [layer ...]
+Auto-bench & simulate inference cost: error: argument layer: invalid int value: 'linear+relu+sigmoid'
+",MPSPDZ,linear+relu+sigmoid,16
+128,"Baseline command failed: G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\venv\Scripts\python.exe G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\protocols\MPSPDZ\run_inference.py --stage linear+relu+sigmoid --width 16 --batch 128
+Output:
+usage: Auto-bench & simulate inference cost [-h] [-i ITERS] [--csv FILE]
+                                            layer [layer ...]
+Auto-bench & simulate inference cost: error: argument layer: invalid int value: 'linear+relu+sigmoid'
+",MPSPDZ,linear+relu+sigmoid,16
+64,"Baseline command failed: G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\venv\Scripts\python.exe G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\protocols\MPSPDZ\run_inference.py --stage linear+relu+sigmoid --width 32 --batch 64
+Output:
+usage: Auto-bench & simulate inference cost [-h] [-i ITERS] [--csv FILE]
+                                            layer [layer ...]
+Auto-bench & simulate inference cost: error: argument layer: invalid int value: 'linear+relu+sigmoid'
+",MPSPDZ,linear+relu+sigmoid,32
+128,"Baseline command failed: G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\venv\Scripts\python.exe G:\Users\22543\Desktop\paper\trustworthy pre-diagnosis\experiments\protocols\MPSPDZ\run_inference.py --stage linear+relu+sigmoid --width 32 --batch 128
+Output:
+usage: Auto-bench & simulate inference cost [-h] [-i ITERS] [--csv FILE]
+                                            layer [layer ...]
+Auto-bench & simulate inference cost: error: argument layer: invalid int value: 'linear+relu+sigmoid'
+",MPSPDZ,linear+relu+sigmoid,32
