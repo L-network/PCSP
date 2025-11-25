@@ -22,6 +22,18 @@ SCRIPT_PATHS = {
         os.path.join("protocols", "MPSPDZ", "run_inference.py"),
         os.path.join("pcsp", "protocols", "MPSPDZ", "run_inference.py"),
     ],
+    "Falcon": [
+        os.path.join("protocols", "Falcon", "run_inference.py"),
+        os.path.join("pcsp", "protocols", "Falcon", "run_inference.py"),
+    ],
+    "Swift": [
+        os.path.join("protocols", "Swift", "run_inference.py"),
+        os.path.join("pcsp", "protocols", "Swift", "run_inference.py"),
+    ],
+    "Cheetah": [
+        os.path.join("protocols", "Cheetah", "run_inference.py"),
+        os.path.join("pcsp", "protocols", "Cheetah", "run_inference.py"),
+    ],
 }
 
 
@@ -84,6 +96,6 @@ if __name__ == "__main__":
     stage = os.environ.get("PCSP_STAGE", "linear+relu+sigmoid")
     batches = [64, 128]
     widths = [16, 32]
-    protos = ["ABY3", "SecureNN", "MPSPDZ"]
+    protos = ["ABY3", "SecureNN", "MPSPDZ", "Falcon", "Swift", "Cheetah"]
     out_csv = os.path.join(os.path.dirname(__file__), "out", "baselines.csv")
     sweep_and_write(protos, stage, batches, widths, out_csv)

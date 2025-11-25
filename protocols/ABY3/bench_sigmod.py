@@ -2,9 +2,6 @@
 #!/usr/bin/env python3
 import time, argparse, math
 
-AVG_COMM = 128.0          # **估值**：用多项式/LUT 近似产生一次开销
-POLY_DEG = 4              # 4 阶泰勒/PP 近似
-
 def approx_sigmoid(x):
     # 4-term polynomial 近似
     return 0.5 + 0.25*x - 0.0208*x**3 + 0.00208*x**5  

@@ -3,8 +3,6 @@
 import time
 import argparse
 
-# 模拟 SecureNN 每次 ReLU 的通信量（字节）
-AVG_COMM = 96.0  
 
 def main(iters: int):
     # 微基准：本地 ReLU 耗时

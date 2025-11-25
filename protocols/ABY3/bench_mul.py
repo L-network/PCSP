@@ -3,9 +3,6 @@
 import time
 import argparse
 
-# 模拟 ABY3 每次乘法的通信量（字节），可根据真实协议调整
-AVG_COMM = 256.0  
-
 def main(iters: int):
     # 微基准：仅测量本地乘法耗时
     start = time.time()

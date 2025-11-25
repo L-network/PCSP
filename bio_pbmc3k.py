@@ -112,7 +112,6 @@ def main():
     (W1, b1), (W2, b2) = train_mlp_numpy(X, y, hidden=cfg.net.width, epochs=80, lr=0.1)
 
     # Plug weights into PCSP runtime
-    from .runtime import np as _np  # just to reference numpy
     params = [(W1, b1), (W2, b2)]
     y_prob, stats = run_inference(cfg, params, X)
     from .eval import _latency_ms
@@ -132,4 +131,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

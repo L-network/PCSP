@@ -3,8 +3,7 @@
 import time
 import argparse
 
-# 模拟 ABY3 每次 ReLU 的通信量（字节）
-AVG_COMM = 64.0  
+
 
 def main(iters: int):
     # 微基准：仅测量本地 ReLU (max(0,x)) 耗时

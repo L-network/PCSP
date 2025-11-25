@@ -76,7 +76,7 @@ Latency model: `latency_ms = rounds*RTT_ms + (bytes*8)/(bw_gbps*1e9)*1000`.
 File: `pcsp/baselines.py`
 
 - Purpose: provide a thin wrapper to call your existing `protocols/*/run_inference.py`
-  scripts (ABY3, SecureNN, MPSPDZ), parse their console outputs, and write a unified CSV.
+  scripts (ABY3, SecureNN, MPSPDZ, Falcon, Swift, Cheetah), parse their console outputs, and write a unified CSV.
 - The wrapper auto-detects whether `protocols/` lives at repo root or under `pcsp/protocols/`.
 - Run example (writes `pcsp/out/baselines.csv`): `python -m pcsp.baselines`
 - Adjust script paths or CLI arguments inside `pcsp/baselines.py` if your scripts differ.

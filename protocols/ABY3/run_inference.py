@@ -25,17 +25,6 @@ from typing import Dict, Tuple
 BENCH_DIR = pathlib.Path(__file__).parent
 BENCH_ITERS = 2000
 
-# in seconds & bytes if bench script missing
-# Default per-op (time_s, comm_bytes) for ABY3 if bench_<op>.py missing
-DEFAULT = {
-    "add":  (1e-6,    0.0),    # 本地加法
-    "mul":  (5e-6,  128.0),    # 内置乘法 (+1 rt)
-    "div":  (8e-6,  128.0),    # 1–2 轮，取 1 轮成本
-    "relu": (12.5e-6,320.0),   # 2–3 rt，平均 2.5×128 B
-    "sigm": (20e-6,512.0),     # 4×SM
-}
-OPS = ["add","mul","div","relu","sigm"]
-
 # ─── Helper: run bench_<op>.py and parse its output  ───────────
 def bench_op(op: str) -> Tuple[float,float]:
     script = BENCH_DIR / f"bench_{op}.py"

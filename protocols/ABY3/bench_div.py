@@ -2,9 +2,7 @@
 # -*- coding: utf-8 -*-
 import time
 import argparse
-
-# 模拟 ABY3 每次除法的通信量（字节）
-AVG_COMM = 192.0  
+ 
 
 def main(iters: int):
     # 微基准：仅测量本地除法耗时

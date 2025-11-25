@@ -26,16 +26,6 @@ BENCH_DIR = pathlib.Path(__file__).parent
 BENCH_ITERS = 2000
 
 
-# Default per-op (time_s, comm_bytes) for MP-SPDZ if bench_<op>.py missing
-DEFAULT = {
-    "add":  (1e-6,    0.0),    # 本地加法
-    "mul":  (5e-6,  128.0),    # Beaver triplet (+1 rt)
-    "div":  (8e-6,  128.0),    # Newton 1 轮
-    "relu": (15e-6, 384.0),    # 3×SecMul (3 rt)
-    "sigm": (15e-6, 384.0),    # 3×SecMul (3 rt)
-}
-OPS = ["add","mul","div","relu","sigm"]
-
 # ─── Helper: run bench_<op>.py and parse its output  ───────────
 def bench_op(op: str) -> Tuple[float,float]:
     script = BENCH_DIR / f"bench_{op}.py"

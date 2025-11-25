@@ -25,15 +25,6 @@ from typing import Dict, Tuple
 BENCH_DIR = pathlib.Path(__file__).parent
 BENCH_ITERS = 2000
 
-# Default per-op (time_s, comm_bytes) for SecureNN if bench_<op>.py missing
-DEFAULT = {
-    "add":  (1e-6,    0.0),    # 本地加法
-    "mul":  (5e-6,  128.0),    # Beaver triplet (+1 rt)
-    "div":  (8e-6,  160.0),    # Hybrid division (2 rt ≈160 B)
-    "relu": (10e-6,  96.0),    # Bicoptor comparator
-    "sigm": (0.5e-6,128.0),    # 多项式近似 + 1×比较
-}
-OPS = ["add","mul","div","relu","sigm"]
 
 # ─── Helper: run bench_<op>.py and parse its output  ───────────
 def bench_op(op: str) -> Tuple[float,float]:

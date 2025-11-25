@@ -1,6 +1,6 @@
 # Baseline Adapter Spec
 
-To integrate external baselines (e.g., ABY3, SecureNN, MP-SPDZ) with the
+To integrate external baselines (e.g., ABY3, SecureNN, MP-SPDZ, Falcon, Swift, Cheetah) with the
 `pcsp/baselines.py` wrapper, each baseline should expose a script:
 
 - Path: `protocols/<Proto>/run_inference.py` (or `pcsp/protocols/<Proto>/run_inference.py`)
@@ -20,4 +20,3 @@ If your script uses different flags/paths, adjust `SCRIPT_PATHS` or call strings
 
 This design keeps PCSP artifact minimal and avoids vendoring large third-party
 code while enabling one-command comparisons.
-

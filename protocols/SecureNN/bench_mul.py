@@ -3,8 +3,6 @@
 import time
 import argparse
 
-# 模拟 SecureNN 每次乘法的通信量（字节）
-AVG_COMM = 128.0  
 
 def main(iters: int):
     # 微基准：本地整数乘法耗时
